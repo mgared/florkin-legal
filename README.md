@@ -32,9 +32,9 @@ they live at stable HTTPS URLs.
    produces by default:
 
    ```
-   https://misaelgared.github.io/florkin-legal/privacy-policy.html
-   https://misaelgared.github.io/florkin-legal/terms-of-service.html
-   https://misaelgared.github.io/florkin-legal/support.html
+   https://mgared.github.io/florkin-legal/privacy-policy.html
+   https://mgared.github.io/florkin-legal/terms-of-service.html
+   https://mgared.github.io/florkin-legal/support.html
    ```
 
    The constants in `AppConstants.swift` already point at the clean
@@ -58,9 +58,9 @@ they live at stable HTTPS URLs.
 
 5. Wait ~1 minute, then verify all three URLs are live:
 
-   - https://misaelgared.github.io/florkin-legal/privacy
-   - https://misaelgared.github.io/florkin-legal/terms
-   - https://misaelgared.github.io/florkin-legal/support
+   - https://mgared.github.io/florkin-legal/privacy
+   - https://mgared.github.io/florkin-legal/terms
+   - https://mgared.github.io/florkin-legal/support
 
 That's it — copy those URLs into App Store Connect's privacy and support URL
 fields, and Florkin will deep-link to them from Settings.

@@ -5,7 +5,7 @@ layout: default
 
 # Florkin Terms of Service
 
-_Last updated: May 14, 2026_
+_Last updated: December 27, 2026_
 
 These Terms of Service ("Terms") govern your use of the Florkin iOS
 application (the "App"). By creating an account or using the App, you agree
@@ -24,9 +24,10 @@ maintaining the confidentiality of your credentials. Tell us immediately at
 **misaelgared@gmail.com** if you suspect unauthorized access.
 
 You may delete your account at any time in **Settings → Delete Account**.
-Deletion is permanent and removes your profile, dates, goals, habits, money
-records, household data, locations, connections, and any other personal data
-we hold.
+Deletion is permanent and removes your profile, dates, goals, habits, Health
+Quest progress, money records, household data, locations, connections, and
+any other personal data we hold, as described in our
+[Privacy Policy](privacy).
 
 ## 3. Acceptable use
 
@@ -41,8 +42,11 @@ When using Florkin you agree not to:
 - Reverse engineer, decompile, or scrape the App or its services beyond what
   is permitted by law.
 
-We reserve the right to suspend or terminate accounts that violate these
-rules.
+**Florkin has zero tolerance for objectionable content and abusive users.**
+You can report any user or content from their profile or from a request they
+sent you, and block them so they can no longer reach you. We review every
+report within 24 hours, and we will remove offending content and suspend or
+permanently ban the accounts responsible.
 
 ## 4. Your content
 

@@ -5,7 +5,7 @@ layout: default
 
 # Florkin Privacy Policy
 
-_Last updated: May 14, 2026_
+_Last updated: December 27, 2026_
 
 This Privacy Policy describes how Florkin ("we," "us," or "our") collects, uses,
 and shares your information when you use the Florkin iOS application (the
@@ -30,7 +30,14 @@ information and we do not use it for advertising.
   dates (birthdays, anniversaries), goals, habits, income/expense/savings
   entries, household chores, shopping items, and notes you add.
 - **Relationship data** — the people you add to your orbit (family, friends,
-  lover), and any connection or co-organizer requests you send or accept.
+  lover), where you place them (rings, arcs), and any connection,
+  co-organizer, household, or savings-goal requests you send or accept.
+- **Health Quest data** — the habits and goals you track, which ones you
+  complete, the points you earn in each category, and your resulting levels
+  and streaks.
+- **Mood** (only when you set one) — the emoji and short note you choose.
+- **Safety reports and blocks** — if you report or block someone, the report
+  (reason and any details you write) and the block.
 - **Location** (only when you opt in) — your approximate or precise location
   is stored only while you have **Location Sharing** enabled in Settings and
   is visible only to the audience groups or specific users you authorize.
@@ -58,15 +65,42 @@ analytics about your activity in the App.
 
 ## 4. How we share information
 
-- **With people you choose.** Dates, goals, habits, and savings goals are
-  shared only with the audience groups (Family, Friends, House Members) or
-  specific users you select. Your location is shared only with users you
-  explicitly authorize.
+- **Your public profile.** Your display name, name, and avatar are visible to
+  other signed-in Florkin users, so people can recognise you and connect with
+  you. Unless you turn off **Settings → Find Me by Name**, other users can
+  find you by searching your name.
+- **With people you choose.** Everything else is private until you share it.
+  For each date, goal, habit, and savings goal — and separately for your
+  family orbit, friends orbit, Health Quest levels, mood, and location — you
+  choose who can see it:
+  - **Everyone on Florkin** — any signed-in user, including people you are
+    not connected with;
+  - relationship groups — **Family**, **Friends**, **Lover**, **House
+    Members**;
+  - specific parts of your orbit — individual **rings**, **arcs**, or
+    **grandparents**;
+  - or specific people.
+  Our servers work out who belongs to each group from the connections and
+  households you have. Nothing is shared until you choose an audience other
+  than private.
+- **Your orbits.** If you share an orbit, viewers see the people in it with
+  their names, roles, and avatars. You can hide any individual person. Photos
+  you uploaded of people who don't have a Florkin account are never shared.
+- **People you block** can't see anything you share — even items shared
+  with Everyone on Florkin — and can't send you requests or nudges.
 - **With our service provider, Google Firebase.** Florkin stores account and
   app data in Firebase Authentication, Firestore, Cloud Storage, and Firebase
   Cloud Messaging. Firebase processes data on our behalf subject to their
   [terms](https://firebase.google.com/terms) and
   [privacy policy](https://policies.google.com/privacy).
+- **With DiceBear**, if you pick a generated avatar. The App loads it from
+  [DiceBear](https://www.dicebear.com) (api.dicebear.com), which receives
+  the avatar's random seed and your device's IP address — not your name or
+  account.
+- **With Apple WeatherKit**, to show the weather where someone who shares
+  their location with you is. The App sends Apple that location (never
+  your account details) to fetch the forecast, under
+  [Apple's privacy policy](https://www.apple.com/legal/privacy/).
 - **When required by law** or to protect rights, safety, and security.
 
 We do **not** sell or rent your personal information to third parties.
@@ -74,13 +108,28 @@ We do **not** sell or rent your personal information to third parties.
 ## 5. Data retention
 
 We keep your data as long as your account is active. You can delete your
-account at any time in **Settings → Delete Account**; we permanently remove
-your profile, people entries, dates, goals, habits, money records, household
-data, locations, connection records, and authentication record. Cloud
-Functions logs may retain anonymized request metadata for up to 30 days for
-debugging.
+account at any time in **Settings → Delete Account**. We then permanently
+remove your profile, email, settings, people entries, dates, goals, habits,
+Health Quest points and levels, money records, households you own, your
+shares in other people's savings goals, locations, moods, connections,
+requests and nudges sent to or by you, uploaded photos, and your
+authentication record. If you signed in with Apple, we also revoke Florkin's
+access to your Apple ID. Entries other people made about you (for example,
+you in their orbit) stay in their account but are no longer linked to yours;
+your name is removed from household history.
 
-## 6. Your rights
+Reports you filed or that were filed about you are kept as moderation
+records so we can act on abuse. Cloud Functions logs may retain request
+metadata for up to 30 days for debugging.
+
+## 6. Safety
+
+You can report or block any user from their profile or from a request they
+sent you. Reports are reviewed within 24 hours, and the person you report is
+not told who reported them. We may remove content or suspend accounts that
+violate our [Terms of Service](terms).
+
+## 7. Your rights
 
 Depending on where you live, you may have the right to:
 
@@ -93,23 +142,23 @@ Depending on where you live, you may have the right to:
 
 To exercise any of these rights, email **misaelgared@gmail.com**.
 
-## 7. Children's privacy
+## 8. Children's privacy
 
 Florkin is not directed at children under 13. We do not knowingly collect
 personal information from children under 13. If you believe a child has
 provided personal information to us, please contact us so we can remove it.
 
-## 8. International transfers
+## 9. International transfers
 
 Florkin's backend runs on Google Firebase. Data may be processed in countries
 other than the one you live in. By using the App you consent to this transfer.
 
-## 9. Changes to this policy
+## 10. Changes to this policy
 
 We may update this policy from time to time. Material changes will be
 announced in-app or via email. The "Last updated" date above always reflects
 the current version.
 
-## 10. Contact
+## 11. Contact
 
 Questions, requests, or complaints? Email **misaelgared@gmail.com**.
